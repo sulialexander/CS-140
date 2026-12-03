@@ -1,0 +1,38 @@
+nav { 
+    display: flex;
+    gap: 20px;
+    background-color: rgb(107, 158, 187);
+
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration:none;
+}
+
+.current {
+    color: rgb(247, 163, 163);
+    text-decoration: underline;
+}
+
+table, th, td { 
+    border: 1px solid black; 
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a{
+        background-color: rgb(95, 4, 4);
+        padding: 10px;
+        font-size: x-large;
+        text-align: center;
+        color: rgb(240, 178, 9);
+        border-radius: 5px;
+        
+
+        
+    }
+}
