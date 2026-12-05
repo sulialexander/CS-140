@@ -229,14 +229,15 @@ figcaption {
     color: var(--muted);
 }
 
+/* Masonry-style gallery: each photo keeps its own shape */
 .gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.25rem;
+    column-count: 3;
+    column-gap: 1.25rem;
 }
 
 .gallery figure {
-    margin: 0;
+    margin: 0 0 1.25rem;
+    break-inside: avoid;
     overflow: hidden;
     border-radius: var(--radius);
     background: var(--surface);
@@ -245,13 +246,12 @@ figcaption {
 
 .gallery img {
     width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
+    height: auto;
     border-radius: 0;
     transition: transform 0.4s;
 }
 
-.gallery figure:hover img { transform: scale(1.04); }
+.gallery figure:hover img { transform: scale(1.03); }
 .gallery figcaption { padding: 0.6rem 0.9rem; margin: 0; }
 
 /* ---------- Table ---------- */
@@ -370,6 +370,7 @@ footer p { max-width: 760px; margin: 0.4rem auto; }
     .hero { min-height: 55vh; padding: 2rem 1.5rem; }
     .hero h1 { font-size: 2.6rem; }
     section { padding: 1.4rem; }
+    .gallery { column-count: 2; }
 }
 
 /* ---------- Mobile ---------- */
@@ -392,4 +393,5 @@ footer p { max-width: 760px; margin: 0.4rem auto; }
     .hero { min-height: 60vh; margin-top: 0; }
     button, .btn { width: 100%; text-align: center; }
     .source { white-space: normal; }
+    .gallery { column-count: 1; }
 }
