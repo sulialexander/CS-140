@@ -27,7 +27,7 @@ img {
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, mimax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 15px;
 }
 
@@ -58,4 +58,44 @@ input, select, textarea {
 
 }
 
-button
+button {
+    background-color: darkred;
+    color: rgb(233, 190, 82);
+    padding: 5px;
+    border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    main {
+        padding: 10px;
+    }
+   
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a{
+        background-color: rgb(95, 4, 4);
+        padding: 10px;
+        font-size: x-large;
+        text-align: center;
+        color: rgb(240, 178, 9);
+        border-radius: 5px;
+        
+
+        
+    }
+}
