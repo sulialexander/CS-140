@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Send a question about cameras, how they work, or how to choose the right one.">
+    <meta name="author" content="Suli Taufa">
+    <title>Ask a Question | Cameras, Cameras, and Cameras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <p class="site-title">Cameras, Cameras, <span>and Cameras</span></p>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="history.html">History of Cameras</a>
+            <a href="howworks.html">How a Camera Works</a>
+            <a href="types.html">Types of Cameras</a>
+            <a class="current" aria-current="page" href="questions.html">Ask a Question</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Ask a Camera Question</h1>
+        <p class="lead">Curious about cameras or not sure which one to choose? Send me your question.</p>
+
+        <section>
+            <h2>Question Form</h2>
+            <form novalidate>
+                <label for="personname">Name</label>
+                <input type="text" id="personname" name="personname" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                    <option>History</option>
+                    <option>How a camera works</option>
+                    <option>Types of cameras</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="question">Your question</label>
+                <textarea id="question" name="question" required></textarea>
+
+                <button type="submit">Send question</button>
+            </form>
+            <p id="form-message" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Suli Taufa</p>
+        <p class="ai-note">AI-enhanced version: Claude (Anthropic) redesigned the CSS, restructured the HTML, and polished the wording of this copy of the site. The original, non-AI version is the graded one.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
