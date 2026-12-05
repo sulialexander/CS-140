@@ -19,6 +19,69 @@ table, th, td {
     border: 1px solid black; 
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+iframe {
+    max-width: 100%;
+}
+
+.site-title {
+    font-size: x-large;
+    font-weight: bold;
+
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    gap: 10px;
+    
+}
+
+input, select, textarea {
+    padding: 8px;
+
+}
+
+button {
+    background-color: darkred;
+    color: rgb(233, 190, 82);
+    padding: 5px;
+    border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    main {
+        padding: 10px;
+    }
+   
+}
+
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
